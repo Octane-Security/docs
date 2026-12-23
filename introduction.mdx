@@ -1,8 +1,10 @@
 ---
 title: What is Octane?
-description: 'Octane is a developer-first platform to battle-test smart contracts with cutting-edge machine learning. Our engines search for issues in your source code, and show you concretely what matters and how to fix it.'
+description: 'Octane finds and fixes the exploit chains across your whole system. It runs on every code change and shows how each vulnerability could be exploited, why it exists, and how to fix it.'
 icon: 'globe'
 ---
+
+Octane analyzes web applications, backend services, infrastructure software, and blockchain systems. The detector reference in these docs covers smart contracts written in Solidity. For other languages and systems, see the Octane FAQ at https://www.octane.security/post/faq or contact your Octane team.
 
 <CardGroup cols={2}>
   <Card
@@ -19,7 +21,7 @@ icon: 'globe'
 
 ## Vulnerability Detection
 
-Octane's vulnerability detection system employs state-of-the-art machine learning to precisely identify niche, protocol-specific bugs alongside typical coding issues. This method ensures exceptionally accurate pattern recognition, drastically reducing false alarms and surpassing the capabilities of traditional static analysis.
+Octane combines rule-based detectors with AI analysis that follows how code behaves across a system. It checks whether each suspected flaw can be exploited before reporting it. The detectors below cover smart contracts.
 
 <CardGroup cols={2}>
   <Card title='Advanced Detectors' icon='stars' href='detectors/advanced/'>
@@ -32,7 +34,7 @@ Octane's vulnerability detection system employs state-of-the-art machine learnin
 
 ## Code Fix Engine
 
-Octane's Code Fix Engine is built from the ground up to fix vulnerabilities in Solidity smart contracts. Once an issue is identified, Octane's Code Fix Engine spins up automatically to draft a fix. This can massively cut down on the time it takes to fix a vulnerability.
+When Octane finds a vulnerability in a Solidity smart contract, the Code Fix Engine drafts a fix for your team to review.
 
 <CardGroup cols={1}>
   <Card title='Code Fix Engine' icon='wrench' href='essentials/code-fix'>
